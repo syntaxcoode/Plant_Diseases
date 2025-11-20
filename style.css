@@ -1,0 +1,196 @@
+/* ===== Reset & Body ===== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f5f5f7;
+  color: #333;
+  direction: rtl;
+  line-height: 1.6;
+}
+
+/* ===== Header ===== */
+header {
+  background: #5a3ea1;
+  color: white;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+header h1 {
+  font-size: 1.5rem;
+}
+
+header nav a {
+  color: white;
+  margin-left: 1rem;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+header nav a:hover {
+  color: #d1c4e9;
+}
+
+/* ===== Main Sections ===== */
+main {
+  padding: 2rem;
+}
+
+section {
+  margin-bottom: 3rem;
+}
+
+/* ===== Diseases Cards ===== */
+.disease-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2rem;
+}
+
+.disease-card {
+  background: #ffffff;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.disease-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.18);
+}
+
+.disease-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+}
+
+.disease-card h3 {
+  color: #5a3ea1;
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+}
+
+.disease-card h4 {
+  margin: 0.5rem 0 0.2rem 0;
+  font-weight: 600;
+  color: #333;
+}
+
+.disease-card ul {
+  margin-left: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+/* ===== Upload & Search Sections ===== */
+.upload-section, .search-section, .auth-section, .contact-section {
+  background: #ffffff;
+  padding: 2rem;
+  margin: 2rem auto;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+  max-width: 800px;
+  transition: box-shadow 0.3s;
+}
+
+.upload-section:hover, .search-section:hover, .auth-section:hover, .contact-section:hover {
+  box-shadow: 0 12px 25px rgba(0,0,0,0.18);
+}
+
+.upload-section h2, .search-section h2, .auth-section h2, .contact-section h2 {
+  text-align: center;
+  color: #5a3ea1;
+  margin-bottom: 1.5rem;
+}
+
+/* ===== Inputs & Buttons ===== */
+input[type="text"], input[type="email"], input[type="password"], input[type="file"], textarea {
+  padding: 0.7rem;
+  margin-bottom: 1rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  width: 100%;
+  font-size: 1rem;
+  transition: border 0.3s, box-shadow 0.3s;
+}
+
+input:focus, textarea:focus {
+  outline: none;
+  border-color: #5a3ea1;
+  box-shadow: 0 0 5px rgba(90, 62, 161, 0.5);
+}
+
+button {
+  background: #5a3ea1;
+  color: white;
+  border: none;
+  padding: 0.8rem 1.2rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: background 0.3s, transform 0.2s;
+}
+
+button:hover {
+  background: #45297a;
+  transform: translateY(-2px);
+}
+
+/* ===== Results Section ===== */
+.results-section {
+  margin-top: 1.5rem;
+}
+
+.results-section img {
+  margin: 1rem 0;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 400px;
+}
+
+/* ===== Search Results ===== */
+#searchResults .disease-card {
+  display: inline-block;
+  width: 250px;
+  margin: 0.5rem;
+  vertical-align: top;
+}
+
+/* ===== Paragraphs & Links ===== */
+.auth-section p, .contact-section p {
+  text-align: center;
+}
+
+.auth-section a, .contact-section a {
+  color: #5a3ea1;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.auth-section a:hover, .contact-section a:hover {
+  text-decoration: underline;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .disease-cards {
+    grid-template-columns: 1fr;
+  }
+
+  #searchResults .disease-card {
+    width: 100%;
+  }
+}

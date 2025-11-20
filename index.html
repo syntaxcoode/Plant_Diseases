@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تشخيص أمراض النباتات المنزلية</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>تشخيص أمراض النباتات المنزلية</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="login.html">Login</a>
+      <a href="signup.html">Sign Up</a>
+      <a href="contact.html">تواصل معنا</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- قسم رفع الصور والتشخيص -->
+    <section class="upload-section">
+      <h2>ارفع صورة النبات للتشخيص</h2>
+      <input type="file" id="plantImage" accept="image/*">
+      <button id="diagnoseBtn">تشخيص</button>
+
+      <div class="results-section" id="results">
+        <!-- هنا هتظهر نتيجة التشخيص -->
+      </div>
+    </section>
+
+    <!-- قسم البحث عن الأمراض -->
+    <section class="search-section">
+      <h2>البحث عن الأمراض</h2>
+      <input type="text" id="searchInput" placeholder="اكتب اسم المرض">
+      <button id="searchBtn">بحث</button>
+      <div id="searchResults"></div>
+    </section>
+
+    <!-- عرض كل الأمراض -->
+    <section class="diseases-section" id="diseases">
+      <h2>الأمراض الشائعة للنباتات المنزلية </h2>
+      <div id="diseaseCards" class="disease-cards"></div>
+    </section>
+  </main>
+
+  <script src="diseases.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
